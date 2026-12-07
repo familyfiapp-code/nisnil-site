@@ -301,7 +301,52 @@ gtag('js',new Date());gtag('config','G-R91PK86YHW');
 .wa-fab svg{width:22px;height:22px}.wa-fab:hover{background:#18763f}@media (max-width:760px){.wa-fab span{display:none}.wa-fab{bottom:calc(84px + env(safe-area-inset-bottom,0px))}}
 .g-band{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(22px,4vw,36px);margin-block:8px 48px;box-shadow:var(--shadow)}
 .g-band h2{font-size:clamp(24px,3.6vw,34px)}.ref-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center}@media (max-width:760px){.ref-grid{grid-template-columns:1fr}}.g-band p.s{color:var(--muted);margin-top:6px}
-</style></head>
+</style><style>
+/* 3D scroll story: FamilyFi's five parts come together in one planner (Three.js + GSAP ScrollTrigger) */
+.z3{position:relative;background:linear-gradient(180deg,var(--paper) 0%,var(--paper-2) 100%);border-block:1px solid var(--line)}
+.z3-stage{position:relative;height:100vh;height:100svh;min-height:600px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center;gap:40px;max-width:1760px;margin:0 auto;padding:96px clamp(16px,4.5vw,88px) 40px}
+.z3-story{position:relative;min-height:360px}
+.z3-step{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;opacity:0;transform:translateY(12px);transition:opacity .35s cubic-bezier(.22,1,.36,1),transform .35s cubic-bezier(.22,1,.36,1);pointer-events:none}
+.z3-step.on{opacity:1;transform:none;pointer-events:auto}
+.z3-step h2{font-size:clamp(30px,4vw,48px);margin-top:14px}
+.z3-step p{color:var(--ink-2);max-width:32em;margin-top:14px;font-size:17px}
+.z3-list{list-style:none;margin:18px 0 0;padding:0;border-top:1px solid var(--line);max-width:420px}
+.z3-list li{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15.5px;color:var(--ink)}
+.z3-list i{flex:none;width:12px;height:12px;border-radius:4px}
+.z3-price{display:flex;gap:24px;margin-top:16px;align-items:baseline;flex-wrap:wrap}
+.z3-price b{font:600 26px Fraunces,Georgia,serif;color:var(--ink)}.z3-price small{color:var(--muted);font-size:13px;margin-right:6px}
+.z3-step .cta{margin-top:22px}
+.z3-viz{position:relative;height:100%;min-height:340px}
+.z3-viz canvas{position:absolute;inset:0;width:100%!important;height:100%!important;display:block}
+.z3-fb{position:absolute;inset:0;display:grid;place-items:center}
+.z3-fb svg{width:min(78%,460px);height:auto}
+.z3-tags{position:absolute;inset:0;pointer-events:none}
+.z3-tags span{position:absolute;left:0;top:0;font:600 12.5px Inter,sans-serif;color:var(--ink);white-space:nowrap;padding:6px 10px;border-radius:10px;background:#fff;border:1px solid var(--line);box-shadow:0 8px 20px -12px rgba(19,35,31,.4);opacity:0;will-change:transform,opacity}
+.z3-dots{position:absolute;left:clamp(16px,4.5vw,88px);bottom:28px;display:flex;gap:6px}
+.z3-dots i{width:26px;height:3px;border-radius:3px;background:var(--line);transition:background-color .2s}
+.z3-dots i.on{background:var(--green)}
+.z3-note{position:absolute;right:clamp(16px,4.5vw,88px);bottom:24px;font-size:12px;color:var(--muted)}
+@media (max-width:760px){
+  .z3-stage{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;gap:8px;padding:76px 16px 96px;align-items:stretch}
+  .z3-viz{order:-1;min-height:0}
+  .z3-story{min-height:310px}
+  .z3-step{justify-content:flex-start}
+  .z3-step h2{font-size:27px;margin-top:10px}
+  .z3-step p{font-size:15.5px;margin-top:10px}
+  .z3-list{margin-top:10px}.z3-list li{padding:6px 0;font-size:14.5px}
+  .z3-price{margin-top:10px}.z3-price b{font-size:22px}
+  .z3-step .cta{margin-top:14px;flex-direction:row}
+  .z3-step .cta .btn{width:auto;flex:1 1 auto}
+  .z3-tags,.z3-dots{display:none}
+  .z3-note{bottom:72px;right:16px}
+}
+.z3.static .z3-stage{height:auto;min-height:0;grid-template-columns:1fr;padding-block:56px}
+.z3.static .z3-story{min-height:0;display:grid;gap:44px}
+.z3.static .z3-step{position:static;opacity:1;transform:none}
+.z3.static .z3-viz{height:300px;order:-1}
+.z3.static .z3-dots{display:none}
+</style>
+</head>
 <body>
 <header class="site-head"><div class="wrap">
   <a class="logo" href="/" aria-label="Nisnil AI-Finance Solutions home"><svg class="lg-anim" viewBox="0 0 160 160" width="36" height="36" role="img" aria-label="Nisnil" style="flex:none;display:block"><style>.nb1,.nb2{transform-box:fill-box;transform-origin:bottom;animation:nbg .8s cubic-bezier(.2,.8,.2,1) both}.nb2{animation-delay:.45s}.ndg{transform-box:fill-box;transform-origin:top left;animation:ndg .5s .2s ease-out both}.nar{transform-box:fill-box;transform-origin:bottom;animation:nar .8s .95s cubic-bezier(.3,1.6,.5,1) both}@keyframes nbg{from{transform:scaleY(0)}to{transform:scaleY(1)}}@keyframes ndg{from{transform:scale(0)}to{transform:scale(1)}}@keyframes nar{from{transform:translateY(18px);opacity:0}to{transform:none;opacity:1}}@media (prefers-reduced-motion:reduce){.lg-anim *{animation:none!important}}</style><rect x="8" y="8" width="144" height="144" rx="36" fill="#0e5a4f"/><g fill="#fff"><rect class="nb1" x="42" y="50" width="20" height="66" rx="3"/><path class="ndg" d="M42 53 Q42 50 45 50 H58 Q61 50 63 53 L118 113 Q119 116 116 116 H101 Q98 116 96 113 L42 53Z"/><rect class="nb2" x="98" y="58" width="20" height="58" rx="3"/></g><path class="nar" d="M108 26 L128 52 H116 V60 H100 V52 H88 Z" fill="#e0a03a"/></svg><span class="logo-text"><b>nisnil</b><small>AI-Finance Solutions</small></span></a>
@@ -331,6 +376,67 @@ gtag('js',new Date());gtag('config','G-R91PK86YHW');
     <span class="sample">Illustration · sample data</span>
   </div>
 </div></section>
+
+<section class="z3" id="familyfi-3d" aria-label="How FamilyFi brings your family's money together">
+  <div class="z3-stage">
+    <div class="z3-story">
+      <div class="z3-step on">
+        <span class="eyebrow">FamilyFi · 1 of 5</span>
+        <h2>Your family's money, in one place</h2>
+        <p>Every rupee, loan, investment and insurance policy of your family in one private planner.</p>
+      </div>
+      <div class="z3-step">
+        <span class="eyebrow">FamilyFi · 2 of 5</span>
+        <h2>Saved in your own Google Drive</h2>
+        <p>Your data stays yours. No ads, no data selling.</p>
+      </div>
+      <div class="z3-step">
+        <span class="eyebrow">FamilyFi · 3 of 5</span>
+        <h2>Five jobs, one planner</h2>
+        <ul class="z3-list">
+          <li><i style="background:#0e5a4f"></i>Statements &amp; SMS</li>
+          <li><i style="background:#e0a03a"></i>Budgets &amp; trends</li>
+          <li><i style="background:#2f7f71"></i>Loans &amp; EMIs</li>
+          <li><i style="background:#b9c9bf"></i>Insurance renewals</li>
+          <li><i style="background:#13231f"></i>Live net worth</li>
+        </ul>
+      </div>
+      <div class="z3-step">
+        <span class="eyebrow">FamilyFi · 4 of 5</span>
+        <h2>Checked like a finance team</h2>
+        <p>Reconciled balances, nothing counted twice, and a clear trail behind every number.</p>
+      </div>
+      <div class="z3-step">
+        <span class="eyebrow">FamilyFi · 5 of 5</span>
+        <h2>Start free for 15 days</h2>
+        <div class="z3-price"><div><small>Yearly</small><b>₹999</b></div><div><small>Monthly</small><b>₹99</b></div></div>
+        <p>No card needed. Launch prices till 31 Dec 2026.</p>
+        <div class="cta">
+          <a class="btn btn-pri" href="/familyfi/">Try FamilyFi free</a>
+          <a class="btn btn-sec" href="/familyfi/demo/">See the demo</a>
+        </div>
+      </div>
+    </div>
+    <div class="z3-viz" id="z3viz">
+      <div class="z3-fb" id="z3fb" aria-hidden="true">
+        <svg viewBox="0 0 460 300" fill="none">
+          <ellipse cx="230" cy="250" rx="150" ry="22" fill="#13231f" opacity=".08"/>
+          <path d="M230 190 370 132 230 74 90 132Z" fill="#13231f"/>
+          <path d="M230 176 370 118 230 60 90 118Z" fill="#b9c9bf"/>
+          <path d="M230 162 370 104 230 46 90 104Z" fill="#2f7f71"/>
+          <path d="M230 148 370 90 230 32 90 90Z" fill="#e0a03a"/>
+          <path d="M230 134 370 76 230 18 90 76Z" fill="#0e5a4f"/>
+          <path d="M170 80 250 47M185 90 290 47" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".85"/>
+        </svg>
+      </div>
+      <div class="z3-tags" id="z3tags" aria-hidden="true">
+        <span>Statements &amp; SMS</span><span>Budgets &amp; trends</span><span>Loans &amp; EMIs</span><span>Insurance renewals</span><span>Live net worth</span>
+      </div>
+    </div>
+    <div class="z3-dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+    <span class="z3-note">Illustration</span>
+  </div>
+</section>
 
 <section class="s" id="services" style="padding-top:16px"><div class="wrap">
   <div class="s-head"><span class="eyebrow">Products &amp; services</span><h2>One finance partner, many jobs done well.</h2><p>Start with FamilyFi today. More AI-driven tools and services are on the way.</p></div>
@@ -460,5 +566,120 @@ var w=document.createElement('p');w.style.cssText='margin:12px 0 0;font-size:13p
 if(m){v=m[1].toUpperCase();localStorage.setItem(k,JSON.stringify({c:v,t:now}));}else{var o=JSON.parse(localStorage.getItem(k)||'null');if(o&&now-o.t<30*864e5)v=o.c;}
 if(!v)return;var fix=function(){document.querySelectorAll('a[href*="familyfi.app.nisnil.co.in"],a[href^="/app/"],a[href^="https://nisnil.co.in/app/"]').forEach(function(a){if(a.href.indexOf('ref=')<0)a.href=a.href+(a.href.indexOf('?')<0?'?':'&')+'ref='+v;});};
 fix();document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(a)fix();},true);}catch(e){}})();</script><script>/* animated logos: play once on load, replay on hover/tap */
-document.addEventListener('mouseover',function(e){var s=e.target.closest&&e.target.closest('a,div');if(!s||(e.relatedTarget&&s.contains(e.relatedTarget)))return;var g=s.querySelector(':scope > svg.lg-anim');if(!g||g._busy)return;var n=g.cloneNode(true);n._busy=1;g.replaceWith(n);setTimeout(function(){n._busy=0},2500);});</script><a class="wa-fab" href="https://wa.me/919825883499?text=Hi%20Nisnil%2C%20I%20have%20a%20question." target="_blank" rel="noopener" aria-label="Chat with FamilyFi on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.3z"/></svg><span>WhatsApp us</span></a><style>.wa-fab{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:40;display:flex;align-items:center;gap:8px;background:#1f8f4e;color:#fff;border-radius:999px;padding:12px 16px;font:600 14.5px Inter,sans-serif;text-decoration:none;box-shadow:0 10px 26px -8px rgba(0,0,0,.4)}.wa-fab svg{width:22px;height:22px}@media (max-width:760px){.wa-fab span{display:none}.wa-fab{bottom:calc(84px + env(safe-area-inset-bottom,0px))}}</style></body>
+document.addEventListener('mouseover',function(e){var s=e.target.closest&&e.target.closest('a,div');if(!s||(e.relatedTarget&&s.contains(e.relatedTarget)))return;var g=s.querySelector(':scope > svg.lg-anim');if(!g||g._busy)return;var n=g.cloneNode(true);n._busy=1;g.replaceWith(n);setTimeout(function(){n._busy=0},2500);});</script><a class="wa-fab" href="https://wa.me/919825883499?text=Hi%20Nisnil%2C%20I%20have%20a%20question." target="_blank" rel="noopener" aria-label="Chat with FamilyFi on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.3z"/></svg><span>WhatsApp us</span></a><style>.wa-fab{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:40;display:flex;align-items:center;gap:8px;background:#1f8f4e;color:#fff;border-radius:999px;padding:12px 16px;font:600 14.5px Inter,sans-serif;text-decoration:none;box-shadow:0 10px 26px -8px rgba(0,0,0,.4)}.wa-fab svg{width:22px;height:22px}@media (max-width:760px){.wa-fab span{display:none}.wa-fab{bottom:calc(84px + env(safe-area-inset-bottom,0px))}}</style><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script type="module">
+{
+const sec=document.getElementById('familyfi-3d');
+const steps=[...sec.querySelectorAll('.z3-step')];
+const dots=[...sec.querySelectorAll('.z3-dots i')];
+const viz=document.getElementById('z3viz');
+const fb=document.getElementById('z3fb');
+const tagEls=[...document.querySelectorAll('#z3tags span')];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let progress=0, active=0;
+function setStep(i){
+  if(i===active) return; active=i;
+  steps.forEach((s,k)=>s.classList.toggle('on',k===i));
+  dots.forEach((d,k)=>d.classList.toggle('on',k<=i));
+}
+const canGL=(()=>{try{const c=document.createElement('canvas');return !!(c.getContext('webgl2')||c.getContext('webgl'));}catch(e){return false}})();
+if(reduce||!window.gsap||!window.ScrollTrigger){
+  sec.classList.add('static');
+}else{
+  gsap.registerPlugin(ScrollTrigger);
+  const small=matchMedia('(max-width:760px)').matches;
+  ScrollTrigger.create({trigger:sec,start:'top top',end:small?'+=260%':'+=300%',pin:'.z3-stage',scrub:1,anticipatePin:1,
+    onUpdate:self=>{progress=self.progress;setStep(Math.min(4,Math.floor(progress*5+1e-4)));}});
+  if(canGL){
+    const near=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){near.disconnect();boot();}},{rootMargin:'600px 0px'});
+    near.observe(sec);
+  }
+}
+async function boot(){
+  let THREE;
+  try{THREE=await import('https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js');}catch(e){return;}
+  const W=()=>viz.clientWidth,H=()=>viz.clientHeight;
+  const renderer=new THREE.WebGLRenderer({antialias:true,alpha:true,powerPreference:'low-power'});
+  renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.5));
+  renderer.setSize(W(),H(),false);
+  renderer.outputColorSpace=THREE.SRGBColorSpace;
+  viz.prepend(renderer.domElement);
+  fb.style.display='none';
+  const scene=new THREE.Scene();
+  const cam=new THREE.PerspectiveCamera(30,W()/H(),.1,100);
+  cam.position.set(0,1.6,10.5);cam.lookAt(0,-.1,0);
+  scene.add(new THREE.HemisphereLight(0xffffff,0xd9cfbd,1.6));
+  const key=new THREE.DirectionalLight(0xfff1dc,2.4);key.position.set(4,7,5);scene.add(key);
+  const fill=new THREE.DirectionalLight(0xdfeee8,.8);fill.position.set(-5,2,3);scene.add(fill);
+
+  // soft contact shadow drawn on a canvas, so no shadow maps are needed
+  const sc=document.createElement('canvas');sc.width=sc.height=128;
+  const g=sc.getContext('2d');const gr=g.createRadialGradient(64,64,4,64,64,62);
+  gr.addColorStop(0,'rgba(19,35,31,.32)');gr.addColorStop(1,'rgba(19,35,31,0)');g.fillStyle=gr;g.fillRect(0,0,128,128);
+  const shadow=new THREE.Mesh(new THREE.PlaneGeometry(4.4,3),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(sc),transparent:true,depthWrite:false}));
+  shadow.rotation.x=-Math.PI/2;shadow.position.y=-1.15;scene.add(shadow);
+
+  // one rounded card shape, extruded thin; five colours from the site palette
+  const w=2.5,h=1.6,r=.18,sh=new THREE.Shape();
+  sh.moveTo(-w/2+r,-h/2);sh.lineTo(w/2-r,-h/2);sh.quadraticCurveTo(w/2,-h/2,w/2,-h/2+r);sh.lineTo(w/2,h/2-r);sh.quadraticCurveTo(w/2,h/2,w/2-r,h/2);
+  sh.lineTo(-w/2+r,h/2);sh.quadraticCurveTo(-w/2,h/2,-w/2,h/2-r);sh.lineTo(-w/2,-h/2+r);sh.quadraticCurveTo(-w/2,-h/2,-w/2+r,-h/2);
+  const geo=new THREE.ExtrudeGeometry(sh,{depth:.07,bevelEnabled:true,bevelThickness:.015,bevelSize:.015,bevelSegments:1,curveSegments:4});
+  geo.rotateX(-Math.PI/2);geo.translate(0,-.035,0);
+  const cols=['#0e5a4f','#e0a03a','#2f7f71','#b9c9bf','#13231f'];
+  const lineMat=new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.85});
+  const bar=new THREE.PlaneGeometry(1,.09);
+  const group=new THREE.Group();scene.add(group);
+  const cards=cols.map((c,i)=>{
+    const m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:c,roughness:.6,metalness:.05}));
+    // a few printed lines so each card reads as a page of the planner
+    [[-.35,.95,-.45],[-.5,.65,-.2],[-.55,.55,.05]].forEach(([x,len,z])=>{const b=new THREE.Mesh(bar,i===3?new THREE.MeshBasicMaterial({color:0x13231f,transparent:true,opacity:.5}):lineMat);b.rotation.x=-Math.PI/2;b.scale.x=len;b.position.set(x+len/2-.3,.06,z);m.add(b);});
+    group.add(m);return m;
+  });
+  // a saffron rupee coin rests on the planner
+  const coin=new THREE.Mesh(new THREE.CylinderGeometry(.32,.32,.07,24),new THREE.MeshStandardMaterial({color:'#e0a03a',roughness:.35,metalness:.45}));
+  scene.add(coin);
+
+  const K=[
+    {rx:.5, ry:-.55,gap:.1, spread:0,  fan:0,  s:1,   coin:1},
+    {rx:.14,ry:-1.3,gap:.1, spread:0,  fan:0,  s:1.05,coin:1},
+    {rx:.55,ry:-.4, gap:.62,spread:.36,fan:.14,s:.9,  coin:0},
+    {rx:.5, ry:-.55,gap:.1, spread:0,  fan:0,  s:1,   coin:1},
+    {rx:.72,ry:-.12,gap:.1, spread:0,  fan:0,  s:.95, coin:1}
+  ];
+  const ss=t=>t*t*(3-2*t);
+  const pose=p=>{const x=Math.min(p*4,3.9999),i=Math.floor(x),t=ss(x-i),a=K[i],b=K[i+1],o={};for(const k in a)o[k]=a[k]+(b[k]-a[k])*t;return o;};
+  let mx=0,my=0,lx=0,ly=0;
+  addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;},{passive:true});
+  let cur=pose(0),visible=true;const t0=performance.now();
+  new IntersectionObserver(es=>{visible=es[0].isIntersecting;}).observe(viz);
+  const v=new THREE.Vector3();
+  function frame(now){
+    requestAnimationFrame(frame);
+    if(!visible)return;
+    const tgt=pose(progress);for(const k in cur)cur[k]+=(tgt[k]-cur[k])*.12;
+    lx+=(mx-lx)*.05;ly+=(my-ly)*.05;
+    const tt=(now-t0)/1000,narrow=W()<560;
+    group.rotation.set(cur.rx+ly*.16,cur.ry+lx*.32+Math.sin(tt*.35)*.04,0);
+    group.position.y=Math.sin(tt*.8)*.06+.15;
+    group.scale.setScalar(cur.s*(narrow?.8:1));
+    cards.forEach((m,i)=>{const c=i-2;m.position.set(c*cur.spread,-c*cur.gap,c*cur.spread*.45);m.rotation.y=c*cur.fan;});
+    // coin sits on the top card, lifts away while the cards are apart
+    v.set(.55,.1+(1-cur.coin)*.9,.25);cards[0].localToWorld(v);
+    coin.position.copy(v);coin.rotation.set(group.rotation.x,group.rotation.y+tt*.6,0);
+    coin.scale.setScalar(Math.max(.001,cur.coin)*(narrow?.8:1));
+    shadow.scale.setScalar(1+(cur.gap-.1)*.3);shadow.material.opacity=1-(cur.gap-.1)*.8;
+    renderer.render(scene,cam);
+    const apart=Math.max(0,(cur.gap-.2)/.42);
+    if(!narrow)cards.forEach((m,i)=>{v.set(1.4,0,0);m.localToWorld(v);v.project(cam);
+      tagEls[i].style.transform=`translate(${((v.x*.5+.5)*W()+14).toFixed(1)}px,${((-v.y*.5+.5)*H()-14).toFixed(1)}px)`;
+      tagEls[i].style.opacity=Math.min(1,apart).toFixed(2);});
+  }
+  requestAnimationFrame(frame);
+  new ResizeObserver(()=>{renderer.setSize(W(),H(),false);cam.aspect=W()/H();cam.updateProjectionMatrix();}).observe(viz);
+  ScrollTrigger.refresh();
+}
+}
+</script>
+</body>
 </html>
